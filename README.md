@@ -1,3 +1,26 @@
+## libcaer_driver (rolling) - 1.5.8-1
+
+The packages in the `libcaer_driver` repository were released into the `rolling` distro by running `/usr/bin/bloom-release --ros-distro rolling libcaer_driver` on `Mon, 28 Dec 2026 14:25:20 -0000`
+
+The `libcaer_driver` package was released.
+
+Version of package(s) in repository `libcaer_driver`:
+
+- upstream repository: https://github.com/ros-event-camera/libcaer_driver.git
+- release repository: https://github.com/ros2-gbp/libcaer_driver-release.git
+- rosdistro version: `1.5.7-1`
+- old version: `1.5.7-1`
+- new version: `1.5.8-1`
+
+Versions of tools used:
+
+- bloom version: `0.14.4`
+- catkin_pkg version: `1.1.1`
+- rosdep version: `0.27.0`
+- rosdistro version: `1.1.0`
+- vcstools version: `0.1.42`
+
+
 ## libcaer_driver (lyrical) - 1.5.8-1
 
 The packages in the `libcaer_driver` repository were released into the `lyrical` distro by running `/usr/bin/bloom-release --ros-distro lyrical libcaer_driver` on `Mon, 28 Dec 2026 14:20:32 -0000`
