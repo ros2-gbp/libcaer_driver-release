@@ -1,1 +1,1 @@
-{"base": "cdc3246", "parent": "debian/rolling/libcaer_driver", "previous": "a80cd2e", "trim": "", "trimbase": ""}
+{"base": "a1ce3c2", "parent": "debian/rolling/libcaer_driver", "previous": "33fc8e0", "trim": "", "trimbase": ""}
